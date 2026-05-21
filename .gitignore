@@ -1,0 +1,7 @@
+.env
+*.exe
+*.out
+/vendor/
+/tmp/
+__debug_bin*
+internal/gen/
